@@ -865,7 +865,7 @@ html.om-nocursor:has([data-om-cursor]) input, html.om-nocursor:has([data-om-curs
 </footer>
 
 <div style="{{ peekStyle }}"><div style="{{ peekInner }}"></div><sc-if value="{{ peekHasVideo }}" hint-placeholder-val="{{ false }}"><video key="{{ peekVideo }}" ref="{{ peekRef }}" autoPlay="{{ true }}" muted="{{ true }}" playsInline="{{ true }}" preload="auto" onPlaying="{{ peekPlaying }}" style="{{ peekVideoStyle }}"></video></sc-if></div>
-<div ref="{{ cursorRef }}" style="position:fixed;left:0;top:0;width:0;height:0;z-index:90;pointer-events:none;will-change:transform;display:{{ cursorDisplay }}">
+<div ref="{{ cursorRef }}" style="position:fixed;left:0;top:0;width:0;height:0;z-index:100;pointer-events:none;will-change:transform;display:{{ cursorDisplay }}">
   <div ref="{{ cursorDotRef }}" data-om-cursor="1" style="position:absolute;left:-28px;top:-28px;width:56px;height:56px;border-radius:50%;background:var(--line);display:flex;align-items:center;justify-content:center;opacity:0;transform:scale(0.29);transition:transform 500ms cubic-bezier(0.16,1,0.3,1),background 300ms ease,opacity 250ms ease">
     <span ref="{{ cursorLabelRef }}" class="t-body-sm t-medium" style="color:#ffffff;opacity:0;transition:opacity 200ms ease">View</span>
   </div>
